@@ -1,5 +1,7 @@
 # FunnelLingo
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mooshee-funnellingo-mcp-08db5168/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mooshee-funnellingo-mcp-08db5168)
+
 Translate website pages, review changes, and publish approved wording from your
 agent. FunnelLingo preserves page structure and protected names and leaves
 visitor-entered form values out of translation.
